@@ -1,4 +1,4 @@
-FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:595.0.0-emulators
+FROM gcr.io/google.com/cloudsdktool/google-cloud-cli:596.0.1-emulators
 
 RUN apt-get update \
     && apt-get install --yes tini \
